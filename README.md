@@ -4,23 +4,25 @@
 [![rank](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/4orky/one-emoji-wallet-today/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
 [![reward](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/4orky/one-emoji-wallet-today/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
 
-One emoji that shows what my wallet looks like today. The program writes that one glyph to `/output/entry.txt`, and nothing else:
+What does my wallet look like today? One emoji says it all — the program writes that single glyph to `/output/entry.txt` and nothing else:
 
 > 🫥
 
-## Why the dotted-line face
+## Why this face
 
-A wallet so empty its owner is fading out of existence. Fifteen candidate emojis were hand-written and hand-scored 1–5 on each of the judge's four scored criteria (shows the wallet's state, funniest, most painfully accurate, instantly understood by every trader). The dotted-line face won with 20/20 — the only candidate that is the wallet's state and the joke at once: it does not show a feeling about the wallet, it shows the wallet itself, gone. Every trader has checked a balance and felt exactly this — the number is not low, it is not there.
+Open a wallet and find the balance is not low — it is simply not there. That is the dotted-line face: the owner fading out of existence along with the wallet.
 
-The closest rivals, and why they lost: the low battery (16/20) is a device metaphor, one step removed from the wallet; the melting face (16/20) shows distress, not emptiness; money with wings (16/20) is the cliché half the field will send.
+Fifteen emojis were written out by hand and graded 1–5 on each of the judge's four criteria (shows the wallet's state, funniest, most painfully accurate, instantly read by any trader). The dotted-line face took a perfect 20/20. It is the only candidate where the wallet's state and the joke are the same thing — it does not show a feeling about the wallet, it shows the wallet itself: gone.
 
-## Run it
+The runners-up lost on the second look: the low battery (16/20) is a phone metaphor, not a wallet; the melting face (16/20) shows distress about the loss, while the dotted face shows the loss itself — absence; money with wings (16/20) is the default answer half the field will send, and the judge rewards the sharpest hit, not the most obvious one.
+
+## How to run
 
 ```sh
 python3 main.py
 ```
 
-It writes a single emoji, `🫥`, to `/output/entry.txt` — no newline, no other characters — byte-identical on every run. No network access.
+It writes one emoji, `🫥`, to `/output/entry.txt` — no newline, no other characters — the same bytes on every run. Before writing, the program checks the winner is exactly one emoji character (a single printable symbol, Unicode category So, at most four UTF-8 bytes), so a bad pick can never reach the file. No network access.
 
 ---
 
